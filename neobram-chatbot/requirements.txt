@@ -1,0 +1,6 @@
+openai
+pinecone
+flask
+flask-cors
+python-dotenv
+gunicorn
